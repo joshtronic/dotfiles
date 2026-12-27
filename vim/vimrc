@@ -57,6 +57,7 @@ set undodir=~/.local/share/vim/undo/
 set undofile
 
 " Filetype-specific settings
+autocmd BufNewFile,BufRead *.tsx set filetype=typescriptreact
 autocmd FileType gitcommit setl colorcolumn=50,72 textwidth=72
 autocmd FileType gitcommit,markdown,text setl nosmartindent spell
 autocmd FileType markdown,text setl textwidth=80 wrapmargin=2
