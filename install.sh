@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 DOTFILES=$HOME/.dotfiles
-GIT_REPO="ssh://git@git.sherver.org:22381/joshtronic/dotfiles.git"
+GIT_REPO="git@github.com:joshtronic/dotfiles.git"
 COMMANDS="curl fzf git"
 ZSH_PLUGINS="$HOME/.zsh/plugins"
 ZSH_PLUGIN_LIST=(
