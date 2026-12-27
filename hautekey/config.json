@@ -1,0 +1,44 @@
+{
+  "bindings" : {
+    "1" : {
+      "app" : "org.alacritty"
+    },
+    "2" : {
+      "app" : "org.mozilla.firefox"
+    },
+    "3" : {
+      "app" : "com.tinyspeck.slackmacgap"
+    },
+    "4" : {
+      "app" : "com.hnc.Discord"
+    },
+    "5" : {
+      "app" : "com.apple.MobileSMS"
+    },
+    "6" : {
+      "app" : "com.apple.Music"
+    },
+    "a" : {
+      "snap" : "leftHalf"
+    },
+    "d" : {
+      "snap" : "rightHalf"
+    },
+    "s" : {
+      "snap" : "restore"
+    },
+    "w" : {
+      "snap" : "maximize"
+    }
+  },
+  "capsLockToControl" : true,
+  "hyperKey" : "rightCommand",
+  "restoreSize" : {
+    "height" : 0.6,
+    "width" : 0.6
+  },
+  "tapAction" : {
+    "type" : "spotlight"
+  },
+  "version" : 1
+}

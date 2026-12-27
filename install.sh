@@ -159,7 +159,7 @@ success "Regenerated Zsh completions"
 
 if [[ $(uname) == Darwin ]]; then
   heading "🍎 macOS"
-  linkage "karabiner" "$HOME/.config/karabiner"
+  linkage "hautekey" "$HOME/.config/hautekey"
   echo "👉 ~/.hushlogin"
   touch "$HOME/.hushlogin"
 fi
